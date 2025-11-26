@@ -1,4 +1,5 @@
-﻿using NetSdrClientApp;
+//коментар
+using NetSdrClientApp;
 using NetSdrClientApp.Networking;
 
 Console.WriteLine(@"Usage:
