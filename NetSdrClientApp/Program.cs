@@ -1,4 +1,4 @@
-//коментар
+
 using NetSdrClientApp;
 using NetSdrClientApp.Networking;
 
